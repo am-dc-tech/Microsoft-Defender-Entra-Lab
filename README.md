@@ -1,4 +1,4 @@
-# 🔐 AMTECHLab — Microsoft Entra & M365 Security Lab
+# 🔐 AMTECHLab — Microsoft Defender and Entra Lab
 
 > Identity & Access Management | Monitoring & Alerting  
 > Tenant: `AMTECHLab.onmicrosoft.com`
